@@ -1,6 +1,5 @@
 package com.example.ternakku.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -12,32 +11,63 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = ForestPrimaryDark,
+    onPrimary = OnForestPrimaryDark,
+    primaryContainer = ForestPrimaryContainerDark,
+    onPrimaryContainer = OnForestPrimaryContainerDark,
+    secondary = TerracottaSecondaryDark,
+    onSecondary = OnTerracottaSecondaryDark,
+    secondaryContainer = TerracottaSecondaryContainerDark,
+    onSecondaryContainer = OnTerracottaSecondaryContainerDark,
+    tertiary = SageTertiaryDark,
+    onTertiary = OnSageTertiaryDark,
+    tertiaryContainer = SageTertiaryContainerDark,
+    onTertiaryContainer = OnSageTertiaryContainerDark,
+    background = BackgroundDark,
+    onBackground = OnBackgroundDark,
+    surface = SurfaceDark,
+    onSurface = OnSurfaceDark,
+    surfaceVariant = SurfaceVariantDark,
+    onSurfaceVariant = OnSurfaceVariantDark,
+    outline = OutlineDark,
+    outlineVariant = OutlineVariantDark,
+    error = ErrorDark,
+    onError = OnErrorDark,
+    errorContainer = ErrorContainerDark,
+    onErrorContainer = OnErrorContainerDark
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    primary = ForestPrimaryLight,
+    onPrimary = OnForestPrimaryLight,
+    primaryContainer = ForestPrimaryContainerLight,
+    onPrimaryContainer = OnForestPrimaryContainerLight,
+    secondary = TerracottaSecondaryLight,
+    onSecondary = OnTerracottaSecondaryLight,
+    secondaryContainer = TerracottaSecondaryContainerLight,
+    onSecondaryContainer = OnTerracottaSecondaryContainerLight,
+    tertiary = SageTertiaryLight,
+    onTertiary = OnSageTertiaryLight,
+    tertiaryContainer = SageTertiaryContainerLight,
+    onTertiaryContainer = OnSageTertiaryContainerLight,
+    background = BackgroundLight,
+    onBackground = OnBackgroundLight,
+    surface = SurfaceLight,
+    onSurface = OnSurfaceLight,
+    surfaceVariant = SurfaceVariantLight,
+    onSurfaceVariant = OnSurfaceVariantLight,
+    outline = OutlineLight,
+    outlineVariant = OutlineVariantLight,
+    error = ErrorLight,
+    onError = OnErrorLight,
+    errorContainer = ErrorContainerLight,
+    onErrorContainer = OnErrorContainerLight
 )
 
 @Composable
 fun TernakKuTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
